@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository is the official implementation of our paper [**BioSyn**](https://doi.org/10.1109/TASE.2026.3672148) and the Second Place solution for [**2025 NeurIPS - MyoChallenge: Towards Human Athletic Intelligence**](https://sites.google.com/view/myosuite/myochallenge/myochallenge-2025) Table Tennis Track - Team BioSyn.
+This repository is the official implementation of our paper published on IEEE Transactions on Automation Science and Engineering [**BioSyn**](https://doi.org/10.1109/TASE.2026.3672148) and the Second Place solution for [**2025 NeurIPS - MyoChallenge: Towards Human Athletic Intelligence**](https://sites.google.com/view/myosuite/myochallenge/myochallenge-2025) Table Tennis Track - Team BioSyn.
 
 <p align="center">
   <img width="1020" height="467" alt="image" src="assets\overview.png" />
