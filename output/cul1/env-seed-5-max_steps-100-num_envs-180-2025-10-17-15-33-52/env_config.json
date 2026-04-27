@@ -1,0 +1,64 @@
+{
+    "env_name": "CustommyoChallengeTableTennisP2",
+    "seed": 5,
+    "weighted_reward_keys": {
+        "solved": 0.0,
+        "reach_dist": 0.0,
+        "act_reg": 0.0,
+        "pose": 0.0,
+        "waist_pose": 5.0,
+        "drop": 5.0,
+        "palm_handle_dist": 10.0,
+        "tip_dist": 10.0,
+        "quat_align": 30.0,
+        "target_pos_align": 50.0,
+        "hit_ball": 0.0,
+        "own_half": 0.0,
+        "opponent_half": 0.0,
+        "ball_target_reward": 0.0,
+        "paddle_x": 0.0,
+        "paddle_y": 0.0,
+        "paddle_z": 0.0,
+        "paddle_vel": 0.0,
+        "open_hand": 0.0,
+        "pelvis_pos": 0.0,
+        "shoulder_pose": 0.0,
+        "hit_vel": 0.0,
+        "x_hit_vel": 0.0,
+        "y_hit_vel": 0.0,
+        "z_hit_vel": 0.0,
+        "pelvis_x_vel": 0.0
+    },
+    "max_episode_steps": 100,
+    "drop_th": 0.05,
+    "hit_time_window": 0.05,
+    "ball_qvel": true,
+    "paddle_mass_range": [
+        0.09,
+        0.16
+    ],
+    "ball_xyz_range": {
+        "high": [
+            -0.75,
+            0.55,
+            1.55
+        ],
+        "low": [
+            -1.3,
+            -0.55,
+            1.35
+        ]
+    },
+    "ball_friction_range": {
+        "high": [
+            1.1,
+            0.006,
+            3e-05
+        ],
+        "low": [
+            0.9,
+            0.004,
+            1e-05
+        ]
+    }
+}
